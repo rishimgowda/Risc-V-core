@@ -1,0 +1,24 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+C:/Users/rishi/Downloads/ALU.v,1776182788,verilog,,C:/Users/rishi/Downloads/ALU_Decoder.v,,ALU,,,,,,,,
+C:/Users/rishi/Downloads/ALU_Decoder.v,1776403462,verilog,,C:/Users/rishi/Downloads/Control_Unit_Top.v,,ALU_Decoder,,,,,,,,
+C:/Users/rishi/Downloads/Control_Unit_Top.v,1776182799,verilog,,C:/Users/rishi/Downloads/Data_Memory.v,C:/Users/rishi/Downloads/ALU_Decoder.v;C:/Users/rishi/Downloads/Main_Decoder.v,Control_Unit_Top,,,,,,,,
+C:/Users/rishi/Downloads/Data_Memory.v,1776196721,verilog,,C:/Users/rishi/Downloads/Decode_Cyle.v,,Data_Memory,,,,,,,,
+C:/Users/rishi/Downloads/Decode_Cyle.v,1776202380,verilog,,C:/Users/rishi/Downloads/Execute_Cycle.v,,decode_cycle,,,,,,,,
+C:/Users/rishi/Downloads/Execute_Cycle.v,1776182813,verilog,,C:/Users/rishi/Downloads/Fetch_Cycle.v,,execute_cycle,,,,,,,,
+C:/Users/rishi/Downloads/Fetch_Cycle.v,1776202137,verilog,,C:/Users/rishi/Downloads/Hazard_unit.v,,fetch_cycle,,,,,,,,
+C:/Users/rishi/Downloads/Hazard_unit.v,1776182822,verilog,,C:/Users/rishi/Downloads/Instruction_Memory.v,,hazard_unit,,,,,,,,
+C:/Users/rishi/Downloads/Instruction_Memory.v,1776402461,verilog,,C:/Users/rishi/Downloads/Main_Decoder.v,,Instruction_Memory,,,,,,,,
+C:/Users/rishi/Downloads/Main_Decoder.v,1776403584,verilog,,C:/Users/rishi/Downloads/Memory_Cycle.v,,Main_Decoder,,,,,,,,
+C:/Users/rishi/Downloads/Memory_Cycle.v,1776182836,verilog,,C:/Users/rishi/Downloads/Mux.v,,memory_cycle,,,,,,,,
+C:/Users/rishi/Downloads/Mux.v,1776182841,verilog,,C:/Users/rishi/Downloads/PC.v,,Mux;Mux_3_by_1,,,,,,,,
+C:/Users/rishi/Downloads/PC.v,1776199848,verilog,,C:/Users/rishi/Downloads/PC_Adder.v,,PC_Module,,,,,,,,
+C:/Users/rishi/Downloads/PC_Adder.v,1776182850,verilog,,C:/Users/rishi/Downloads/Pipeline_Top.v,,PC_Adder,,,,,,,,
+C:/Users/rishi/Downloads/Pipeline_Top.v,1776182854,verilog,,C:/Users/rishi/Downloads/Register_File.v,C:/Users/rishi/Downloads/Fetch_Cycle.v;C:/Users/rishi/Downloads/Decode_Cyle.v;C:/Users/rishi/Downloads/Execute_Cycle.v;C:/Users/rishi/Downloads/Memory_Cycle.v;C:/Users/rishi/Downloads/Writeback_Cycle.v;C:/Users/rishi/Downloads/PC.v;C:/Users/rishi/Downloads/PC_Adder.v;C:/Users/rishi/Downloads/Mux.v;C:/Users/rishi/Downloads/Instruction_Memory.v;C:/Users/rishi/Downloads/Control_Unit_Top.v;C:/Users/rishi/Downloads/Register_File.v;C:/Users/rishi/Downloads/Sign_Extend.v;C:/Users/rishi/Downloads/ALU.v;C:/Users/rishi/Downloads/Data_Memory.v;C:/Users/rishi/Downloads/Hazard_unit.v,Pipeline_top,,,,,,,,
+C:/Users/rishi/Downloads/Register_File.v,1776403747,verilog,,C:/Users/rishi/Downloads/Sign_Extend.v,,Register_File,,,,,,,,
+C:/Users/rishi/Downloads/Sign_Extend.v,1776182863,verilog,,C:/Users/rishi/Downloads/Writeback_Cycle.v,,Sign_Extend,,,,,,,,
+C:/Users/rishi/Downloads/Writeback_Cycle.v,1776182868,verilog,,C:/Users/rishi/riscv_core/riscv_core.srcs/sim_1/new/tb_riscv.v,,writeback_cycle,,,,,,,,
+C:/Users/rishi/riscv_core/riscv_core.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+C:/Users/rishi/riscv_core/riscv_core.srcs/sim_1/new/tb_riscv.v,1776403199,verilog,,,,tb,,,,,,,,

@@ -1,0 +1,27 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../Downloads/ALU.v" \
+"../../../../../Downloads/ALU_Decoder.v" \
+"../../../../../Downloads/Control_Unit_Top.v" \
+"../../../../../Downloads/Data_Memory.v" \
+"../../../../../Downloads/Decode_Cyle.v" \
+"../../../../../Downloads/Execute_Cycle.v" \
+"../../../../../Downloads/Fetch_Cycle.v" \
+"../../../../../Downloads/Hazard_unit.v" \
+"../../../../../Downloads/Instruction_Memory.v" \
+"../../../../../Downloads/Main_Decoder.v" \
+"../../../../../Downloads/Memory_Cycle.v" \
+"../../../../../Downloads/Mux.v" \
+"../../../../../Downloads/PC.v" \
+"../../../../../Downloads/PC_Adder.v" \
+"../../../../../Downloads/Pipeline_Top.v" \
+"../../../../../Downloads/Register_File.v" \
+"../../../../../Downloads/Sign_Extend.v" \
+"../../../../../Downloads/Writeback_Cycle.v" \
+"../../../../riscv_core.srcs/sim_1/new/tb_riscv.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

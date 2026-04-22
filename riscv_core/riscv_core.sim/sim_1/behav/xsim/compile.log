@@ -1,0 +1,79 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/ALU_Decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Control_Unit_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU_Decoder
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'ALU_Decoder' [C:/Users/rishi/Downloads/ALU_Decoder.v:15]
+INFO: [VRFC 10-311] analyzing module Main_Decoder
+INFO: [VRFC 10-311] analyzing module Control_Unit_Top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Data_Memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Data_Memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Decode_Cyle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decode_cycle
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Execute_Cycle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module execute_cycle
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Fetch_Cycle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fetch_cycle
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Hazard_unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module hazard_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Instruction_Memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Instruction_Memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Main_Decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Main_Decoder
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Main_Decoder' [C:/Users/rishi/Downloads/Main_Decoder.v:15]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Memory_Cycle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module memory_cycle
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Mux
+INFO: [VRFC 10-311] analyzing module Mux_3_by_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/PC.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PC_Module
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/PC_Adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PC_Adder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Pipeline_Top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fetch_cycle
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'fetch_cycle' [C:/Users/rishi/Downloads/Fetch_Cycle.v:15]
+INFO: [VRFC 10-311] analyzing module decode_cycle
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'decode_cycle' [C:/Users/rishi/Downloads/Decode_Cyle.v:16]
+INFO: [VRFC 10-311] analyzing module execute_cycle
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'execute_cycle' [C:/Users/rishi/Downloads/Execute_Cycle.v:15]
+INFO: [VRFC 10-311] analyzing module memory_cycle
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'memory_cycle' [C:/Users/rishi/Downloads/Memory_Cycle.v:15]
+INFO: [VRFC 10-311] analyzing module writeback_cycle
+INFO: [VRFC 10-311] analyzing module PC_Module
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'PC_Module' [C:/Users/rishi/Downloads/PC.v:15]
+INFO: [VRFC 10-311] analyzing module PC_Adder
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'PC_Adder' [C:/Users/rishi/Downloads/PC_Adder.v:15]
+INFO: [VRFC 10-311] analyzing module Mux
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Mux' [C:/Users/rishi/Downloads/Mux.v:15]
+INFO: [VRFC 10-311] analyzing module Mux_3_by_1
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Mux_3_by_1' [C:/Users/rishi/Downloads/Mux.v:25]
+INFO: [VRFC 10-311] analyzing module Instruction_Memory
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Instruction_Memory' [C:/Users/rishi/Downloads/Instruction_Memory.v:15]
+INFO: [VRFC 10-311] analyzing module ALU_Decoder
+INFO: [VRFC 10-311] analyzing module Main_Decoder
+INFO: [VRFC 10-311] analyzing module Control_Unit_Top
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Control_Unit_Top' [C:/Users/rishi/Downloads/Control_Unit_Top.v:18]
+INFO: [VRFC 10-311] analyzing module Register_File
+INFO: [VRFC 10-311] analyzing module Sign_Extend
+INFO: [VRFC 10-311] analyzing module ALU
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'ALU' [C:/Users/rishi/Downloads/ALU.v:15]
+INFO: [VRFC 10-311] analyzing module Data_Memory
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Data_Memory' [C:/Users/rishi/Downloads/Data_Memory.v:15]
+INFO: [VRFC 10-311] analyzing module hazard_unit
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'hazard_unit' [C:/Users/rishi/Downloads/Hazard_unit.v:15]
+INFO: [VRFC 10-311] analyzing module Pipeline_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Register_File.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Register_File
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Register_File' [C:/Users/rishi/Downloads/Register_File.v:15]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Sign_Extend.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Sign_Extend
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Sign_Extend' [C:/Users/rishi/Downloads/Sign_Extend.v:15]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/Downloads/Writeback_Cycle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module writeback_cycle
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'writeback_cycle' [C:/Users/rishi/Downloads/Writeback_Cycle.v:15]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/riscv_core/riscv_core.srcs/sim_1/new/tb_riscv.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/rishi/riscv_core/riscv_core.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
